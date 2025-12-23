@@ -13,7 +13,8 @@ st.set_page_config(layout="wide")
 
 # API Key hardcoded for simplicity.
 # WARNING: It is not recommended to expose keys in code for public repositories.
-API_KEY_AUTH = "73b5ae70c690b440e91201075adf1d04"
+API_KEY_AUTH = st.secrets["e10c931c0d587e2b3c22e47c743a7fce"]
+
 
 # Constants for API and image URLs.
 POSTER_BASE_URL = "https://image.tmdb.org/t/p/w500/"
