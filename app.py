@@ -13,7 +13,8 @@ st.set_page_config(layout="wide")
 
 # API Key hardcoded for simplicity.
 # WARNING: It is not recommended to expose keys in code for public repositories.
-API_KEY_AUTH = st.secrets["e10c931c0d587e2b3c22e47c743a7fce"]
+API_KEY_AUTH = st.secrets["TMDB_API_KEY"]
+
 
 
 # Constants for API and image URLs.
