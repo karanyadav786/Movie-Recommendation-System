@@ -3,6 +3,17 @@
 A Movie Recommendation System built using Python and Streamlit.
 This application recommends movies similar to a selected movie using a content-based filtering approach.
 
+🚀 How to Use
+
+Visit the Live App:
+👉 https://movie-recommendation-system-9ezrsmchx2vkw2uyappmr6x.streamlit.app/
+
+Select a movie from the dropdown list.
+
+Click the “Recommend” button.
+
+Instantly view the recommended movies displayed on the screen.
+
 📌 Project Overview
 
 The Movie Recommender System helps users discover new movies by analyzing movie content such as:
